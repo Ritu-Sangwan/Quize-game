@@ -43,4 +43,4 @@ quiz-game/
 
 ## 👩‍💻 Author
 
-GitHub: [Your GitHub Profile](https://github.com/)
+GitHub: [Your GitHub Profile](https://github.com/Ritu-Sangwan)
