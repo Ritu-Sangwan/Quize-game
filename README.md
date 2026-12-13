@@ -1,3 +1,5 @@
+<img width="1177" height="597" alt="quiz-preview png" src="https://github.com/user-attachments/assets/b6f799ff-219b-42c4-8d26-5638eb9cfa52" />
+
 # 🎯 Quiz Game
 
 An interactive Quiz Game website built using HTML, CSS and JavaScript. Test your knowledge by answering multiple-choice questions within a time limit.
