@@ -1,33 +1,46 @@
+# 🎯 Quiz Game
 
-# Programming Practice
+An interactive Quiz Game website built using HTML, CSS and JavaScript. Test your knowledge by answering multiple-choice questions within a time limit.
 
-A collection of programming practice projects
-using HTML, CSS and JavaScript.
+## 🌟 Features
 
-## Technologies Used
+- Interactive multiple-choice questions
+- Countdown timer
+- Correct-answer highlighting
+- Question navigation
+- Score-based quiz experience
+
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-## Project Structure
+## 📸 Project Preview
+
+The application provides a clean and user-friendly quiz interface with multiple-choice answers and a countdown timer.
+
+## 📂 Project Structure
 
 ```text
-programming-practice/
+quiz-game/
 ├── css/
 │   └── style.css
 ├── js/
 │   └── script.js
+├── assets/
 ├── index.html
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## Features
+## 🚀 How to Run
 
-- Interactive web elements
-- CSS styling
-- JavaScript functionality
+1. Clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Start playing the quiz!
 
-## Author
+## 👩‍💻 Author
 
-Ritu Sangwan
+GitHub: [Your GitHub Profile](https://github.com/)
